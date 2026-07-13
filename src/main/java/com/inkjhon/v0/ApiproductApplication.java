@@ -1,4 +1,4 @@
-package com.inkjhon.apiproduct;
+package com.inkjhon.v0;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
